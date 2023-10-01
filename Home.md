@@ -25,3 +25,14 @@ Etant assez polyvalente, je pourrais concevoir, développer l'application, et or
 
 
 ### Sacha MONTEL
+
+### Mon parcours
+Je suis un étudiant en dernière année d'école d'ingénieur informatique. C'est après avoir fait un IUT informatique que j'ai intégré l'école Polytech Lyon, ville où j'ai pu effectuer jusqu'alors toute ma scolarité. J'ai eu l'opportunité de venir étudiant pour ma 5ème année à l'Université du Québec à Chicoutimi. C'est une expérience d'un an au Canada qui me permettra en plus d'avoir un double diplôme en informatique et de goûter la poutine. 
+
+#### Mes expériences
+Je suis intéressé depuis tout petit dans la programmation d'application mobile et c'est durant mon cursus à l'IUT que j'ai pu développer ma première application en java avec Android Studio. L'application rassemblait des services proposés par l'université Lyon 1 (mails, agenda, notes, chat) afin de faciliter la vie étudiante. Après cette première expérience captivante, j'ai décidé pendant le cursus ingénieur de recodé et d'amélioré cette application en utilisant le kit de développement flutter (technologie qui m'intéressait beaucoup, notamment pour le design et le coté cross plate-forme). L'application s'appelle Flowbook est est disponible dans l'Apple Store. Pour finir, je suis en train de développer une autre application avec flutter : LookHome (disponible aussi dans l'Apple Store). 
+
+#### Mon rôle dans l'équipe
+Étant deux sur ce projet, je pense que nous aurons les mêmes rôles lors du développement de l'application. Cependant, ayant déjà eu plusieurs expériences dans ce domaine et notamment avec Android studio, Figma (et quelques formations UI design mobile lors de mon précédent stage), je pense pouvoir être d'une bonne aide lors du déroulement du projet. Notamment pour l'organisation, la vision de projet, l'utilisation d'outils comme firebase et bien sur aider Valentine si elle rencontre des problèmes ;) 
+
+
