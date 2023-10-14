@@ -42,14 +42,56 @@ Comportements: Il passe des heures à faire des recherches sur google et trouve 
 
 ## Compétiteurs
 
-- Groupe Facebook
-- Comptes Instagram
-- Site web de l'UQAC
-- Google maps
+Voici une liste de potentiel compétiteur avec leurs points fort et points faible :
 
-application : 
-vibly
-come on
-Uni-Life
+* Le groupe Facebook des français de l'UQAC
+C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci peuvent échanger et communiquer ainsi que proposer des évènement et des articles à vendre.
+
+> Points forts:
+- Aspect communautaire (tout les membres peuvent ajouté du contenu)
+- Modération
+- Temps réel
+- Simple d'utilisation
+- Pré-existant
+- Gestion d'événement
+- Possibilité de discussion
+- Annonce (ex: logement, iPhone 12)
+- Possibilité de participé à un événement
+- Mise en relation rapide entre personnes
+
+> Points faibles:
+- Trop de contenu (inutile)
+- Pas organisé
+- Il ne contient pas toutes les informations (ex: il faut regarder sur les comptes Instagram)
+
+
+* Vibly
+C'est une application pour suivre l'actualité des associations de son école. Elle est axé sur la vie associative et les événements organiser par l'école (ex: BDE).
+
+> Points forts: 
+- Fonctionnalités dédiées à la vie associative
+- Publication de post possible par la communauté
+- Système de notification
+- Visualisation des événement
+- Gestion des événements pas les associations
+
+> Points faibles: 
+- Manque de cohérence, le design n'est pas intuitif/familier
+- Fonctionnalités inutiles (ex: chat)
+- Est dédié aux associations seulement
+- Son association doit être présente sur l'application
+
+
+* Come on
+C'est une application pour gérer et organisation des événements
+ 
+> Points forts:
+- Fonctionnalités dédiées à l'organisation d'événements
+
+> Points faibles: 
+- Interface complexe (on se perd vite. Sur quelle bouton appuyer ?)
+- Manque de cohérence, interface pas intuitive
+- Fonctionnalités inutiles (ex: GIF dans le chat)
+
 
 ## Valeur ajoutée
