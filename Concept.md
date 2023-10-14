@@ -12,7 +12,7 @@ L'application donne accès à différentes fonctionnalités:
 * Un espace gestion du compte pour gérer ses contributions et son profil.
 * Un système de notification permet de recevoir en direct les nouvelles actualités de l'application.
 
-##Utilisateur cible
+## Utilisateur cible
 
 Notre cible sont les étudiants français venant faire leur étude à l'UQAC. Nous pouvons segmenter nos utilisateurs en deux groupes:
 *Les étudiants qui veulent s'installer. blog/carte
@@ -39,3 +39,17 @@ Motivations : Bien s'installer à Chicoutimi
 Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerais économiser son argent.
 Frustration : Il à du mal a trouver des information. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là bas, les prix des courses, les assurances,...
 Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations aurait pu être centralisé et rendu accessible par d'anciens étudiants. Il s'est inscrit dans groupe Facebook des français à Chicoutimi mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il fini par prendre des décision après plusieurs heures de recherche mais ce demande si celle-ci sont les bonnes.
+
+## Compétiteurs
+
+- Groupe Facebook
+- Comptes Instagram
+- Site web de l'UQAC
+- Google maps
+
+application : 
+vibly
+come on
+Uni-Life
+
+## Valeur ajoutée
