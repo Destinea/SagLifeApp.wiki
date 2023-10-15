@@ -95,3 +95,32 @@ C'est une application pour gérer et organisation des événements
 
 
 ## Valeur ajoutée
+
+Saglife offre une valeur ajoutée significative aux étudiants français qui viennent étudier à Chicoutimi. C'est une application faite pour des étudiants par des étudiants. Et qui de mieux que des étudiants pour comprendre le besoins de ceux-ci ! L'application répond aux besoins spécifiques des étudiants de l'UQAC en leur fournissant :
+
+* Des informations et des ressources utiles : Saglife propose une large gamme d'informations et de ressources utiles pour les étudiants français, telles que des conseils sur l'immigration, les assurances, la culture québécoise, le logement, l'emploi, les études, etc. C'est informations sont de qualités et peuvent être réactualisées.
+
+* Une communauté d'étudiants : Saglife permet aux étudiants français de contribuer à l'application en ajoutant du contenu.
+
+* Des outils de découverte : Saglife permet aux étudiants français de découvrir la ville de Chicoutimi et le Québec grâce à sa carte interactive qui recense les lieux/activités préféré des étudiants.
+
+* Simple d'utilisation : Saglife est une application intuitive qui est faite pour tout le monde !
+
+Comparaison avec les concurrents
+
+Saglife se distingue de ses concurrents par son focus sur les étudiants français et son approche communautaire. En effet, les applications concurrentes ne proposent pas d'informations et de ressources spécifiques aux étudiants français, et elles ne mettent pas l'accent sur la connexion des étudiants entre eux.
+
+Besoins et comportements des utilisateurs
+
+Les besoins et les comportements des utilisateurs identifiés soutiennent la proposition de valeur ajoutée de Saglife. En effet, les étudiants français ont besoin d'informations et de ressources pour s'installer et s'intégrer à leur nouvelle ville. Ils ont également besoin de se connecter avec d'autres étudiants pour se faire des amis et découvrir leur nouvelle ville.
+
+Exemples concrets
+
+Voici quelques exemples concrets de la valeur ajoutée que Saglife peut apporter aux étudiants français :
+
+Un étudiant français qui vient d'arriver à Chicoutimi peut utiliser Saglife pour trouver un logement abordable et adapté à ses besoins.
+Un étudiant français qui souhaite se faire des amis peut utiliser Saglife pour rejoindre un groupe d'étudiants qui partagent ses intérêts.
+Un étudiant français qui souhaite découvrir la ville de Chicoutimi peut utiliser Saglife pour trouver des activités et des événements à faire.
+Conclusion
+
+Saglife offre une valeur ajoutée significative aux étudiants français qui viennent étudier à Chicoutimi. L'application répond aux besoins spécifiques de ces étudiants en leur fournissant des informations, une communauté et des outils de découverte.
