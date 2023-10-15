@@ -126,7 +126,11 @@ Saglife offre une valeur ajoutée significative aux étudiants français qui vie
 
 * Simple d'utilisation : Saglife est une application intuitive qui est faite pour tout le monde !
 
-* Un suivi d'événements : Saglife regroupe tous les événements proposés par l'UQAC et offre la possibilité de les suivre. 
+* Un suivi d'événements : Saglife regroupe tous les événements proposés par l'UQAC et offre la possibilité de les suivre.
+
+* Centralisation : Saglife regroupe les données utiles retrouvante sur différentes plateformes (ex: rassemble les événements).
+
+* Évolutif : Saglife est une petite application qui est proche et à l'écoute de ses utilisateurs. Elle s'améliorera au fur et à mesure de son utilisation.
 
 Saglife se distingue de ses concurrents par son approche communautaire, son focus sur les étudiants et le rassemblement de toutes les fonctionnalités essentiels présentes chez les concurrents.
 
