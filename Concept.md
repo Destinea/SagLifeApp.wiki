@@ -5,18 +5,18 @@
 Saglife est une application communautaire destinée aux étudiants venant étudier à Chicoutimi afin de les aider durant leur séjour (ex: installation, intégration).
 
 L'application donne accès à différentes fonctionnalités:
-* Une carte interactive pour retrouver/rechercher tout les lieux d'intérêts (ex: activité sportive, bar, parc). Chaque lieux est documenté (ex: photos, site web, informations, horaires,  catégorie, ordre de prix, commentaires, notation)
-* Un blog pour retrouver des articles écrit par la communauté et classé dans différentes catégories (ex: immigration, assurances, logement, socialisation, bon plans, aide).
-* Un calendrier pour retrouver tout les prochains évènements et leur informations.
-* Un accueil qui permet d’avoir en un coup d'œil les informations clés de l’application (ex: mes prochaines activités, les derniers articles de blogs) 
+* Une carte interactive pour retrouver/rechercher tout les lieux d'intérêts (ex: activité sportive, bar, parc). Chaque lieu est documenté (ex: photos, site web, informations, horaires,  catégorie, ordre de prix, commentaires, notation)
+* Un blog pour retrouver des articles écrits par la communauté et classés dans différentes catégories (ex: immigration, assurances, logement, socialisation, bons plans, aide).
+* Un calendrier pour retrouver tous les prochains événements et leurs informations.
+* Un accueil qui permet d’avoir en un coup d'œil les informations clé de l’application (ex: mes prochaines activités, les derniers articles de blogs) 
 * Un espace gestion du compte pour gérer ses contributions et son profil.
 * Un système de notification permet de recevoir en direct les nouvelles actualités de l'application.
 
 ## Utilisateur cible
 
-Notre cible sont les étudiants français venant faire leur étude à l'UQAC. Nous pouvons segmenter nos utilisateurs en deux groupes:
-*Les étudiants qui veulent s'installer. blog/carte
-*Les étudiants qui veulent s'intégrer. événement/carte
+Notre cible est les étudiants français venant faire leur étude à l'UQAC. Nous pouvons segmenter nos utilisateurs en deux groupes:
+*Les étudiants qui veulent s'installer. (blog/carte)
+*Les étudiants qui veulent s'intégrer. (événement/carte)
 
 Persona 1:
 
@@ -25,10 +25,10 @@ Nom: Mathilde
 Lieu de résidence: Paris, France
 Études: Étudiante en ingénierie informatique
 Objectif: S'intégrer à Chicoutimi
-Contexte: Mathilde est arrivé il y a un mois à Chicoutimi et habite dans un studio proche de l'UQAC.
+Contexte: Mathilde est arrivée il y a un mois à Chicoutimi et habite dans un studio proche de l'UQAC.
 Frustration: Mathilde aimerait sortir et se faire des amis, mais elle a du mal à trouver des informations sur les événements organisés par l'UQAC. Les informations sont dispersées sur les différents réseaux sociaux et sites web, ce qui rend difficile de trouver les événements correspondant à ses intérêts.
-Mathilde avait voulu s'inscrire aux cours de théâtres organisée par l'UQAC. Elle a découvert l'événement sur le site web de l'université, mais elle n'a pas vu l'annonce à temps et il ne restait plus de place. 
-Comportements : Elle essaye de se renseigner au près de ses camarades de classe, mais Mathilde est timide et ceux-ci ne sorte pas beaucoup non plus. Elle regarde sur le compte Instagram de l'UQAC mais ne trouve pas grand chose. Elle fini par se décourager et rester chez elle.
+Mathilde avait voulu s'inscrire aux cours de théâtre organisés par l'UQAC. Elle a découvert l'événement sur le site web de l'université, mais elle n'a pas vu l'annonce à temps et il ne restait plus de place. 
+Comportements : Elle essaye de se renseigner auprès de ses camarades de classe, mais Mathilde est timide et ceux-ci ne sorte pas beaucoup non plus. Elle regarde sur le compte Instagram de l'UQAC, mais ne trouve pas grand-chose. Elle finit par se décourager et rester chez elle.
 
 Persona 2 :
 Nom : Thomas
@@ -36,9 +36,9 @@ Nom : Thomas
 Lieu de résidence : Bordeaux, France
 Études : Étudiant en sciences humaines
 Motivations : Bien s'installer à Chicoutimi
-Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerais économiser son argent.
-Frustration : Il à du mal a trouver des information. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là bas, les prix des courses, les assurances,...
-Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations aurait pu être centralisé et rendu accessible par d'anciens étudiants. Il s'est inscrit dans groupe Facebook des français à Chicoutimi mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il fini par prendre des décision après plusieurs heures de recherche mais ce demande si celle-ci sont les bonnes.
+Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerait économiser son argent.
+Frustration : Il a du mal à trouver des informations. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là-bas, les prix des courses, les assurances,...
+Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations auraient pu être centralisées et rendues accessible par d'anciens étudiants. Il s'est inscrit dans le groupe Facebook des Français à Chicoutimi, mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il finit par prendre des décisions après plusieurs heures de recherche, mais se demande si celles-ci sont les bonnes.
 
 ## Compétiteurs
 
@@ -46,10 +46,10 @@ Voici une liste de potentiel compétiteur avec leurs points fort et points faibl
 
 **Le groupe Facebook des français de l'UQAC**
 
-C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci peuvent échanger et communiquer ainsi que proposer des évènement et des articles à vendre.
+C'est un groupe communautaire qui regroupe les étudiants de l'UQAC où ceux-ci peuvent échanger et communiquer ainsi que proposer des évènement et des articles à vendre.
 
 > Points forts:
-- Aspect communautaire (tout les membres peuvent ajouté du contenu)
+- Aspect communautaire (tous les membres peuvent ajouter du contenu)
 - Modération
 - Temps réel
 - Simple d'utilisation
@@ -57,7 +57,7 @@ C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci p
 - Gestion d'événement
 - Possibilité de discussion
 - Annonce (ex: logement, iPhone 12)
-- Possibilité de participé à un événement
+- Possibilité de participer à un événement
 - Mise en relation rapide entre personnes
 
 > Points faibles:
@@ -72,19 +72,19 @@ Ce sont des compte Instagram liée à l'UQAC (ex: comptes officiels, association
 > Points forts:
 - Publication d'événements
 - Aspect communautaire
-- tt le monde a Instagram
+- Pré-existant
 - Simple d'utilisation
 - Community Manager
 
 > Points faibles:
-- Trop de compte différents (les informations ne sont pas centralisés)
+- Trop de comptes différents (les informations ne sont pas centralisées)
 - Mauvaise gestion des événements (ex: absence de notification)
-- Publication tardive des événement
+- Publication tardive des événements
 - Difficulté de trouver des informations (quand et ou à t'elle été posté ?)
 
 **Vibly**
 
-C'est une application pour suivre l'actualité des associations de son école. Elle est axé sur la vie associative et les événements organiser par l'école (ex: BDE).
+C'est une application pour suivre l'actualité des associations de son école. Elle est axée sur la vie associative et les événements organisés par l'école (ex: BDE).
 
 > Points forts: 
 - Fonctionnalités dédiées à la vie associative
@@ -96,7 +96,7 @@ C'est une application pour suivre l'actualité des associations de son école. E
 > Points faibles: 
 - Manque de cohérence, le design n'est pas intuitif/familier
 - Fonctionnalités inutiles (ex: chat)
-- Est dédié aux associations seulement
+- L'application est dédiée aux associations seulement
 - Son association doit être présente sur l'application
 
 
@@ -108,7 +108,7 @@ C'est une application pour gérer et organisation des événements
 - Fonctionnalités dédiées à l'organisation d'événements
 
 > Points faibles: 
-- Interface complexe (on se perd vite. Sur quelle bouton appuyer ?)
+- Interface complexe (on se perd vite. Sur quel bouton appuyer ?)
 - Manque de cohérence, interface pas intuitive
 - Fonctionnalités inutiles (ex: GIF dans le chat)
 
@@ -117,15 +117,15 @@ C'est une application pour gérer et organisation des événements
 
 Saglife offre une valeur ajoutée significative aux étudiants français qui viennent étudier à Chicoutimi. C'est une application faite pour des étudiants par des étudiants. Et qui de mieux que des étudiants pour comprendre le besoins de ceux-ci ! L'application répond aux besoins spécifiques des étudiants de l'UQAC en leur fournissant :
 
-* Des informations et des ressources utiles : Saglife propose une large gamme d'informations et de ressources utiles pour les étudiants français, telles que des conseils sur l'immigration, les assurances, la culture québécoise, le logement, l'emploi, les études, etc. Ces informations sont de qualités et sont entretenu.
+* Des informations et des ressources utiles : Saglife propose une large gamme d'informations et de ressources utiles pour les étudiants français, telles que des conseils sur l'immigration, les assurances, la culture québécoise, le logement, l'emploi, les études, etc. Ces informations sont de qualités et sont entretenues.
 
 * Une communauté d'étudiants : Saglife permet aux étudiants français de contribuer à l'application en ajoutant du contenu et de partager des bon plans/ informations. 
 
-* Des outils de découverte : Saglife permet aux étudiants français de découvrir la ville de Chicoutimi et le Québec grâce à sa carte interactive qui recense les lieux/activités recommandé/préféré des étudiants.
+* Des outils de découverte : Saglife permet aux étudiants français de découvrir la ville de Chicoutimi et le Québec grâce à sa carte interactive qui recense les lieux/activités recommandés/préférés des étudiants.
 
 * Simple d'utilisation : Saglife est une application intuitive qui est faite pour tout le monde !
 
-* Un suivi d'événements : Saglife regroupe tous les événements proposé par l'UQAC et offre la possibilité de les suivre. 
+* Un suivi d'événements : Saglife regroupe tous les événements proposés par l'UQAC et offre la possibilité de les suivre. 
 
 Saglife se distingue de ses concurrents par son approche communautaire, son focus sur les étudiants et le rassemblement de toutes les fonctionnalités essentiels présentes chez les concurrents.
 
@@ -146,4 +146,4 @@ Voici deux pages de croquis représentant les interactions possibles de la carte
 [Croquis](https://github.com/ValentineGilles/SagLifeApp/files/12910096/Document.numerise.pdf)
 
 ## Wireframe
-Le wireframe permettant de compléter le chemin idéal est disponible à l'adresse suivante:[lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
+Les wireframes permettant de compléter le chemin idéal est disponible à l'adresse suivante:[lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
