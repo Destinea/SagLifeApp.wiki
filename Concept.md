@@ -20,25 +20,26 @@ Notre cible est les étudiants français venant faire leur étude à l'UQAC. Nou
 
 Persona 1:
 
-Nom: Mathilde
-Âge: 22 ans
-Lieu de résidence: Paris, France
-Études: Étudiante en ingénierie informatique
-Objectif: S'intégrer à Chicoutimi
-Contexte: Mathilde est arrivée il y a un mois à Chicoutimi et habite dans un studio proche de l'UQAC.
-Frustration: Mathilde aimerait sortir et se faire des amis, mais elle a du mal à trouver des informations sur les événements organisés par l'UQAC. Les informations sont dispersées sur les différents réseaux sociaux et sites web, ce qui rend difficile de trouver les événements correspondant à ses intérêts.
-Mathilde avait voulu s'inscrire aux cours de théâtre organisés par l'UQAC. Elle a découvert l'événement sur le site web de l'université, mais elle n'a pas vu l'annonce à temps et il ne restait plus de place. 
-Comportements : Elle essaye de se renseigner auprès de ses camarades de classe, mais Mathilde est timide et ceux-ci ne sorte pas beaucoup non plus. Elle regarde sur le compte Instagram de l'UQAC, mais ne trouve pas grand-chose. Elle finit par se décourager et rester chez elle.
+* Nom: Mathilde
+* Âge: 22 ans
+* Lieu de résidence: Paris, France
+* Études: Étudiante en ingénierie informatique
+* Objectif: S'intégrer à Chicoutimi
+* Contexte: Mathilde est arrivée il y a un mois à Chicoutimi et habite dans un studio proche de l'UQAC.
+* Frustration: Mathilde aimerait sortir et se faire des amis, mais elle a du mal à trouver des informations sur les événements organisés par l'UQAC. Les informations sont dispersées sur les différents réseaux sociaux et sites web, ce qui rend difficile de trouver les événements correspondant à ses intérêts.
+* Mathilde avait voulu s'inscrire aux cours de théâtre organisés par l'UQAC. Elle a découvert l'événement sur le site web de l'université, mais elle n'a pas vu l'annonce à temps et il ne restait plus de place. 
+* Comportements : Elle essaye de se renseigner auprès de ses camarades de classe, mais Mathilde est timide et ceux-ci ne sorte pas beaucoup non plus. Elle regarde sur le compte Instagram de l'UQAC, mais ne trouve pas grand-chose. Elle finit par se décourager et rester chez elle.
 
 Persona 2 :
-Nom : Thomas
-Âge : 20 ans
-Lieu de résidence : Bordeaux, France
-Études : Étudiant en sciences humaines
-Motivations : Bien s'installer à Chicoutimi
-Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerait économiser son argent.
-Frustration : Il a du mal à trouver des informations. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là-bas, les prix des courses, les assurances,...
-Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations auraient pu être centralisées et rendues accessible par d'anciens étudiants. Il s'est inscrit dans le groupe Facebook des Français à Chicoutimi, mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il finit par prendre des décisions après plusieurs heures de recherche, mais se demande si celles-ci sont les bonnes.
+
+* Nom : Thomas
+* Âge : 20 ans
+* Lieu de résidence : Bordeaux, France
+* Études : Étudiant en sciences humaines
+* Motivations : Bien s'installer à Chicoutimi
+* Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerait économiser son argent.
+* Frustration : Il a du mal à trouver des informations. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là-bas, les prix des courses, les assurances,...
+* Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations auraient pu être centralisées et rendues accessible par d'anciens étudiants. Il s'est inscrit dans le groupe Facebook des Français à Chicoutimi, mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il finit par prendre des décisions après plusieurs heures de recherche, mais se demande si celles-ci sont les bonnes.
 
 ## Compétiteurs
 
