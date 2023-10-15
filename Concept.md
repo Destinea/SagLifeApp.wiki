@@ -5,7 +5,7 @@
 Saglife est une application communautaire destinée aux étudiants venant étudier à Chicoutimi afin de les aider durant leur séjour (ex: installation, intégration).
 
 L'application donne accès à différentes fonctionnalités:
-* Une carte interactive pour retrouver/rechercher tout les lieux d'intérêts (ex: activité sportive, bar, parc). Chaque lieu est documenté (ex: photos, site web, informations, horaires,  catégorie, ordre de prix, commentaires, notation)
+* Une carte interactive pour retrouver/rechercher tous les lieux d'intérêts (ex: activité sportive, bar, parc). Chaque lieu est documenté (ex: photos, site web, informations, horaires,  catégorie, ordre de prix, commentaires, notation)
 * Un blog pour retrouver des articles écrits par la communauté et classés dans différentes catégories (ex: immigration, assurances, logement, socialisation, bons plans, aide).
 * Un calendrier pour retrouver tous les prochains événements et leurs informations.
 * Un accueil qui permet d’avoir en un coup d'œil les informations clé de l’application (ex: mes prochaines activités, les derniers articles de blogs) 
