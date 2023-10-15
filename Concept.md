@@ -12,7 +12,7 @@ L'application donne accès à différentes fonctionnalités:
 * Un espace gestion du compte pour gérer ses contributions et son profil.
 * Un système de notification permet de recevoir en direct les nouvelles actualités de l'application.
 
-## Utilisateur cible
+## Utilisateurs cible
 
 Notre cible est les étudiants français venant faire leur étude à l'UQAC. Nous pouvons segmenter nos utilisateurs en deux groupes:
 *Les étudiants qui veulent s'installer. (blog/carte)
