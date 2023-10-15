@@ -129,3 +129,5 @@ Comportements d'utilisateurs:
 - Un étudiant français qui vient d'arriver à Chicoutimi peut utiliser Saglife afin d'avoir des informations et des ressources pour s'installer et s'intégrer à leur nouvelle ville.
 - Un étudiant français qui souhaite se faire des amis peut utiliser Saglife pour participer à des événements.
 - Un étudiant français qui souhaite découvrir la ville de Chicoutimi peut utiliser Saglife pour trouver des activités à faire.
+
+# Technique
