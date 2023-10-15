@@ -44,7 +44,8 @@ Comportements: Il passe des heures à faire des recherches sur google et trouve 
 
 Voici une liste de potentiel compétiteur avec leurs points fort et points faible :
 
-* Le groupe Facebook des français de l'UQAC
+**Le groupe Facebook des français de l'UQAC**
+
 C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci peuvent échanger et communiquer ainsi que proposer des évènement et des articles à vendre.
 
 > Points forts:
@@ -64,7 +65,8 @@ C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci p
 - Pas organisé
 - Il ne contient pas toutes les informations (ex: il faut regarder sur les comptes Instagram)
 
-* Comptes Instagram de l'UQAC
+**Comptes Instagram de l'UQAC**
+
 Ce sont des compte Instagram liée à l'UQAC (ex: comptes officiels, association) qui partage de l'information et des événement.
 
 > Points forts:
@@ -80,7 +82,8 @@ Ce sont des compte Instagram liée à l'UQAC (ex: comptes officiels, association
 - Publication tardive des événement
 - Difficulté de trouver des informations (quand et ou à t'elle été posté ?)
 
-* Vibly
+**Vibly**
+
 C'est une application pour suivre l'actualité des associations de son école. Elle est axé sur la vie associative et les événements organiser par l'école (ex: BDE).
 
 > Points forts: 
@@ -97,7 +100,8 @@ C'est une application pour suivre l'actualité des associations de son école. E
 - Son association doit être présente sur l'application
 
 
-* Come on
+**Come on**
+
 C'est une application pour gérer et organisation des événements
  
 > Points forts:
@@ -131,3 +135,15 @@ Comportements d'utilisateurs:
 - Un étudiant français qui souhaite découvrir la ville de Chicoutimi peut utiliser Saglife pour trouver des activités à faire.
 
 # Technique
+
+## User flow
+
+## Happy path
+
+## Croquis
+Voici deux pages de croquis représentant les interactions possibles de la carte interactives et des différentes possibilités de l'affichage des événements.
+
+[Croquis](https://github.com/ValentineGilles/SagLifeApp/files/12910096/Document.numerise.pdf)
+
+## Wireframe
+Le wireframe permettant de compléter le chemin idéal est disponible à l'adresse suivante:[lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
