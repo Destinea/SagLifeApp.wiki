@@ -39,7 +39,7 @@ Persona 2 :
 * Motivations : Bien s'installer à Chicoutimi
 * Contexte: Thomas est encore en France et prépare son séjour. Il a fait un prêt pour ses études et aimerait économiser son argent.
 * Frustration : Il a du mal à trouver des informations. Il s'inquiète notamment de trouver un logement abordable pour 5 personnes sans se faire arnaquer. Il se pose plein de questions, comme sur l'hiver là-bas, les prix des courses, les assurances,...
-* Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations auraient pu être centralisées et rendues accessible par d'anciens étudiants. Il s'est inscrit dans le groupe Facebook des Français à Chicoutimi, mais il ne le trouve pas très intéressent. En effet, celui-ci est plus un market place qu'autre chose. Il finit par prendre des décisions après plusieurs heures de recherche, mais se demande si celles-ci sont les bonnes.
+* Comportements: Il passe des heures à faire des recherches sur google et trouve que c'est une perte de temps. Car, ces informations auraient pu être centralisées et rendues accessible par d'anciens étudiants. Il s'est inscrit dans le groupe Facebook des Français à Chicoutimi, mais il ne le trouve pas très intéressant. En effet, celui-ci est plus un market place qu'autre chose. Il finit par prendre des décisions après plusieurs heures de recherche, mais se demande si celles-ci sont les bonnes.
 
 ## Compétiteurs
 
