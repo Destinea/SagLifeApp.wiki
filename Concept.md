@@ -64,6 +64,18 @@ C'est un groupe communautaire qui regroupe les étudiants de l'UQAC ou ceux-ci p
 - Pas organisé
 - Il ne contient pas toutes les informations (ex: il faut regarder sur les comptes Instagram)
 
+* Comptes Instagram de l'UQAC
+
+> Points forts:
+- Publication
+- Communautaire
+- tt le monde a Instagram
+- Simple d'utilisation
+- 
+
+> Points faibles:
+- Trop de compte différents (les informations ne sont pas centralisés)
+- Mauvaise gestion des événements
 
 * Vibly
 C'est une application pour suivre l'actualité des associations de son école. Elle est axé sur la vie associative et les événements organiser par l'école (ex: BDE).
