@@ -141,11 +141,11 @@ Comportements d'utilisateurs:
 
 # Technique
 
-## User flow
+## User flow et Happy path
 
 Le User flow complet se trouve [ici](https://www.figma.com/file/xpISJtXaKS52Jl2Q1i7ZlV/User-FLow-SagLife?type=whiteboard&node-id=0%3A1&t=0wAu9KBnhHiiPT8B-1). 
-
-## Happy path
+Le Happy path pour l'ajout d'évènement est représenté par des flèches rouges.
+Les cas d'erreurs les plus fréquents ne sont représentés que pour les événements afin de ne pas surcharger notre diagramme, mais les cas des autres fonctionnalités sont similaires.
 
 ## Croquis
 Voici deux pages de croquis représentant les interactions possibles de la carte interactives et des différentes possibilités de l'affichage des événements.
