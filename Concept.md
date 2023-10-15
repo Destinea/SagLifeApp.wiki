@@ -146,4 +146,4 @@ Voici deux pages de croquis représentant les interactions possibles de la carte
 [Croquis](https://github.com/ValentineGilles/SagLifeApp/files/12910096/Document.numerise.pdf)
 
 ## Wireframe
-Les wireframes permettant de compléter le chemin idéal est disponible à l'adresse suivante:[lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
+Les wireframes permettant de compléter le chemin idéal sont disponible à l'adresse suivante: [lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
