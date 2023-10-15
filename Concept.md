@@ -15,8 +15,8 @@ L'application donne accès à différentes fonctionnalités:
 ## Utilisateurs cible
 
 Notre cible est les étudiants français venant faire leur étude à l'UQAC. Nous pouvons segmenter nos utilisateurs en deux groupes:
-*Les étudiants qui veulent s'installer. (blog/carte)
-*Les étudiants qui veulent s'intégrer. (événement/carte)
+* Les étudiants qui veulent s'installer. (blog/carte)
+* Les étudiants qui veulent s'intégrer. (événement/carte)
 
 Persona 1:
 
