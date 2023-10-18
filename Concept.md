@@ -70,6 +70,10 @@ C'est un groupe communautaire qui regroupe les étudiants de l'UQAC où ceux-ci 
 
 Ce sont des compte Instagram liée à l'UQAC (ex: comptes officiels, association) qui partage de l'information et des événement.
 
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/f0129ae5-b098-4047-9e48-0dcd6d274544" alt="Come on" width="200"/>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/e437cfae-0b7e-4c8a-baf2-a59b787bc309" alt="Come on" width="200"/>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/80e87a90-b911-4f22-88e7-24ef02b84890" alt="Come on" width="200"/>
+
 > Points forts:
 - Publication d'événements
 - Aspect communautaire
@@ -86,6 +90,10 @@ Ce sont des compte Instagram liée à l'UQAC (ex: comptes officiels, association
 **Vibly**
 
 C'est une application pour suivre l'actualité des associations de son école. Elle est axée sur la vie associative et les événements organisés par l'école (ex: BDE).
+
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/6edbfd2a-6278-4309-9341-9c59ac0eb969" alt="Come on" width="200"/>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/ed0bf8e2-decf-4f16-9b3e-04ad54e1339b" alt="Come on" width="200"/>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/601de6e9-acac-48b7-abf8-cb3c2432c4ab" alt="Come on" width="200"/>
 
 > Points forts: 
 - Fonctionnalités dédiées à la vie associative
@@ -104,7 +112,10 @@ C'est une application pour suivre l'actualité des associations de son école. E
 **Come on**
 
 C'est une application pour gérer et organisation des événements
- 
+
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/b9851c7d-54f1-446f-9196-9dae412ecbf6" alt="Come on" width="200"/>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/6a0ffcd7-f33f-4ef8-ba50-d0c2f040f4a2" alt="Come on" width="200"/>
+
 > Points forts:
 - Fonctionnalités dédiées à l'organisation d'événements
 
@@ -154,3 +165,5 @@ Voici deux pages de croquis représentant les interactions possibles de la carte
 
 ## Wireframe
 Les wireframes permettant de compléter le chemin idéal sont disponible à l'adresse suivante: [lien](https://www.figma.com/file/mWMTU7jocYaPkVLQ0tQd55/Fil-de-fer?type=design&node-id=42%3A406&mode=design&t=D9GERBqTaWU51S1Z-1)
+
+<img width="815" alt="image" src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/1b329093-721b-4121-8e47-9dd0d47ccccf">
