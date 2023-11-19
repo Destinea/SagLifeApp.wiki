@@ -34,13 +34,13 @@ En conclusion, nous avons choisi de nous concentrer sur les fonctionnalités cl�
 
 * Accueil:
 * Evénement:
- * Explorer rapidement les événements
- * Avoir plus d'information sur un événement
- * Ajouter un événement
+    * Explorer rapidement les événements
+    * Avoir plus d'information sur un événement
+    * Ajouter un événement
 * Carte:
- * Explorer rapidement les établissements
- * Avoir plus d'information sur un établissement
- * Ajouter un établissement
+    * Explorer rapidement les établissements
+    * Avoir plus d'information sur un établissement
+    * Ajouter un établissement
 * Forum:
 
 ### Spécificités
