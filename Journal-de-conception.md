@@ -23,7 +23,8 @@ Après :
 Nous avons revu la partie map de notre application. Et avons choisi de ne pas implémenter une carte avec des points de repère. Mais une liste d'établissements. Nous nous sommes inspiré de l'application too good to go qui propose à la fois la vue avec des cards et une autre avec des points sur une carte. Par la suite, la map pourra être implémenté dans l'application en plus de la liste des événements.
 Encore une fois, ce n'est pas une question de préférence pour nos personas mais une question de temps. Il est évident que nos utilisateurs pourraient préférés visualiser où se situe les lieux sur une carte.
 
-Avant : 
+Avant 👍 
+
 ![wireframe_map](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/bf986ac9-4ac8-4a1d-80e0-7ce7c10fca6c)
 
 Après : 
@@ -39,6 +40,7 @@ Avant :
 
 
 Après : 
+
 <img width="170" alt="Capture d’écran 2023-11-19 à 09 57 58" src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/9c2dcb17-f3c1-4422-acfd-173d15711725">
 
 
