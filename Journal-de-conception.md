@@ -3,7 +3,7 @@ Cette page recense et explique les différents changement dans notre projet et l
 ## Evolution du concept d'application
 
 ### Passage de XML à Jetpack Compose 
-Nous avons décidé d'arrêter d'utiliser XML et de passer à jetpack compose pour le design de notre application. Le développement n'étant pas très avancé, nous avons pu facilement effectuer cette migration.
+Sous les conseil de notre professeur, nous avons décidé d'arrêter d'utiliser XML et de passer à Jetpack compose pour le design de notre application. Le développement n'étant pas très avancé, nous avons pu facilement effectuer cette migration.
 
 Voici un exemple de composant créé avec XML: 
 
@@ -22,7 +22,7 @@ Nous avons revu la partie map de notre application. Et avons choisi de ne pas im
 
 
 ### Abandon de la possibilité d'ajouter un événement/établissement en favori
-Dans la première version de l'application, il ne serra pas possible d'ajouter un événement ou un établissement en favori comme il était prévu initialement. Cella ne gêne en rien les fonctionnalités clé pour l'utilisateur. Et ses fonctionnalités pourront être rajouté par la suite avec un peu plus de temps.
+Dans la première version de l'application, il ne sera pas possible d'ajouter un événement ou un établissement en favori comme il était prévu initialement. Cela ne gêne en rien les fonctionnalités clés pour l'utilisateur. Et ces fonctionnalités pourront être rajouté par la suite avec un peu plus de temps.
 
 <img width="170" alt="Capture d’écran 2023-11-19 à 09 57 58" src="https://github.com/ValentineGilles/SagLifeApp/assets/107481733/9c2dcb17-f3c1-4422-acfd-173d15711725">
 
@@ -33,6 +33,7 @@ En conclusion, nous avons choisi de nous concentrer sur les fonctionnalités cl�
 ## Fonctionnalités implémentées
 
 * Accueil:
+    * Afficher les 3 derniers posts
 * Evénement:
     * Explorer rapidement les événements
     * Avoir plus d'information sur un événement
