@@ -33,5 +33,6 @@ En conclusion, nous avons choisi de nous concentrer sur les fonctionnalités cl�
 * Forum:
 
 ### Spécificités
-Pour la navigation, nous avons utilisé le composant NavHost avec des fragments. 
+Pour la navigation, nous avons utilisé le composant NavHost avec des fragments.
+
 Pour la base de données, nous avons utilisé firebase.
