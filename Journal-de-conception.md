@@ -82,77 +82,77 @@ Nous avons préparé en amont des questionnaires SEQ et SUS.
 
 ### Tâche 1 : S'inscrire et se connecter
 
-**Moyenne de 4.6/5 **
-**Temps de réalisation moyen : 68 sec**
-**Nombre de clic : 8**
+**Moyenne de 4.6/5** <br>
+**Temps de réalisation moyen : 68 sec** <br>
+**Nombre de clic : 8** <br>
 
-**Deux problèmes ont été remontés : **
-* Si un espace se trouve à la fin de l'adresse mail au moment de la connexion, la connexion échoue (hors les téléphones mettent souvent un espace tout seul après .com)
-* Un utilisateur a eu un problème au niveau de son adresse e-mail qui commence par prenom.nom@... Après avoir mis le premier point, le téléphone met automatiquement un espace. 
+**Deux problèmes ont été remontés :**
+> * Si un espace se trouve à la fin de l'adresse mail au moment de la connexion, la connexion échoue (hors les téléphones mettent souvent un espace tout seul après .com)
+> * Un utilisateur a eu un problème au niveau de son adresse e-mail qui commence par prenom.nom@... Après avoir mis le premier point, le téléphone met automatiquement un espace. 
 
 Ces deux problèmes dépendent peut être uniquement de la configuration du téléphone mais nous allons tout de même vérifier s'il est possible de les prévenir pour que l'utilisateur gagne en confort.
 
-**Voici les suggestions qui ont été faites : **
-* **Mettre un champs mail à la place du champs texte :** Nous devons vérifier si cela existe.
-* **Rendre le bouton de déconnexion plus visible :** Il n'est actuellement pas à l'emplacement prévu, puisque nous n'avons pas encore eu le temps de créer la page de profil..
-*  **Aller au prochain champs quand on appuie sur entrée :** C'est une bonne idée que nous allons étudier
-* **Se connecter directement après l'inscription :** Actuellement il n'est pas nécessaire de confirmer son adresse e-mail pour se connecter sur l'application, donc la suggestion est cohérente, mais pour une meilleure modération, il est évident que nous la ferons valider plus tard. Donc nous ne prendrons pas cette suggestion en compte.
+**Voici les suggestions qui ont été faites :**
+> * **Mettre un champs mail à la place du champs texte :** Nous devons vérifier si cela existe.
+> * **Rendre le bouton de déconnexion plus visible :** Il n'est actuellement pas à l'emplacement prévu, puisque nous n'avons pas encore eu le temps de créer la page de profil..
+> *  **Aller au prochain champs quand on appuie sur entrée :** C'est une bonne idée que nous allons étudier
+> * **Se connecter directement après l'inscription :** Actuellement il n'est pas nécessaire de confirmer son adresse e-mail pour se connecter sur l'application, donc la suggestion est cohérente, mais pour une meilleure modération, il est évident que nous la ferons valider plus tard. Donc nous ne prendrons pas cette suggestion en compte.
 
 ### Tâche 2 : Créer et modifier un post
 
-**Moyenne de 4.6/5 **
-**Temps de réalisation moyen : 35 sec**
-**Nombre de clic : 6**
+**Moyenne de 4.6/5** <br>
+**Temps de réalisation moyen : 35 sec** <br>
+**Nombre de clic : 6** <br>
 
-**Un problème a été remonté : **
-* Le tag de catégorie assigné au post disparait à la modification
+**Un problème a été remonté :**
+> * Le tag de catégorie assigné au post disparait à la modification
 
-**Voici les suggestions qui ont été faites : **
-* Il n'est pas évident de devoir ajouter un tag. Il faudrait en sélectionner un par défaut. : Il est important que les posts soient rangé dans des catégories cohérentes. Les mettre dans un "fourre-tout" par défaut ferait perdre toute l'utilité des filtres.
-* Ajouter la possibilité de mettre plusieurs tags : L'option est à réfléchir si les utilisateurs en voit l'utilité dans des conditions réelles.
+**Voici les suggestions qui ont été faites :**
+> * Il n'est pas évident de devoir ajouter un tag. Il faudrait en sélectionner un par défaut. : Il est important que les posts soient rangé dans des catégories cohérentes. Les mettre dans un "fourre-tout" par défaut ferait perdre toute l'utilité des filtres.
+> * Ajouter la possibilité de mettre plusieurs tags : L'option est à réfléchir si les utilisateurs en voit l'utilité dans des conditions réelles.
 
 
 ### Tâche 3 : Commenter un post de la catégorie "Magasin" et modification de son commentaire
 
-**Moyenne : 5/5 **
-**Temps de réalisation moyen : 30 sec**
-**Nombre de clic : 6**
+**Moyenne : 5/5** <br>
+**Temps de réalisation moyen : 30 sec** <br>
+**Nombre de clic : 6** <br>
 
 
-**Deux problèmes ont été remontés : **
-* Un utilisateur n'a pas vu les filtres de post : Peut-être faudrait il mieux les mettre en avant en changeant leur couleur par défaut.
-* Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
+**Deux problèmes ont été remontés :**
+> *  Un utilisateur n'a pas vu les filtres de post : Peut-être faudrait il mieux les mettre en avant en changeant leur couleur par défaut.
+> * Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
 
-**Voici les suggestions qui ont été faites : **
-* Bloquer commentaires vides** : Evidemment, c'est mieux !
-* Ajouter un bouton "j'aime"** : C'est prévu mais pas dans la version alpha. C'est une fonctionnalité de confort.
-* Modifier l'ordre de tri des commentaires** : Même chose.
+**Voici les suggestions qui ont été faites :**
+> * Bloquer commentaires vides** : Evidemment, c'est mieux !
+> * Ajouter un bouton "j'aime"** : C'est prévu mais pas dans la version alpha. C'est une fonctionnalité de confort.
+> * Modifier l'ordre de tri des commentaires** : Même chose.
 
 ### Tâche 4 : Créer un évènement et afficher ses informations
 
-**Moyenne : 4.2/5 **
-**Temps de réalisation moyen : 1 min**
+**Moyenne : 4.2/5** <br>
+**Temps de réalisation moyen : 1 min** <br> 
 **Nombre de clic : 10**
 
-**Un problème a été remonté : **
-* **Les champs s'effacent quand l'image a été sélectionnée** : Problème à étudier
-* **Ajouter un tri par date** : Prévu !
+**Un problème a été remonté :**
+> * **Les champs s'effacent quand l'image a été sélectionnée** : Problème à étudier
+> * **Ajouter un tri par date** : Prévu !
 
-**Voici les suggestions qui ont été faites : **
-* **Mettre un aperçu de l'image** 
-* **Mettre deux chiffres pour les horaires (16:00 au lieu de 16:0)**
-* **Mettre le texte sur le bouton de sélection d'image en Français**
-* **Si possibilité de ne pas mettre d'image alors mettre une image par défaut en fonction du tag**
-* ** Afficher un message d'erreur pour savoir ce qui empêche l'enregistrement **
-* **Problème avec l'heure de fin qui n'est pas logique** : A étudier
+**Voici les suggestions qui ont été faites :**
+> * **Mettre un aperçu de l'image** 
+> * **Mettre deux chiffres pour les horaires (16:00 au lieu de 16:0)**
+> * **Mettre le texte sur le bouton de sélection d'image en Français**
+> * **Si possibilité de ne pas mettre d'image alors mettre une image par défaut en fonction du tag**
+> * ** Afficher un message d'erreur pour savoir ce qui empêche l'enregistrement **
+> * **Problème avec l'heure de fin qui n'est pas logique** : A étudier
 
 ### Tâche 5 : Afficher un établissement de l'onglet "Carte" et lire les informations
 
-**Moyenne : 5/5 **
-**Temps de réalisation moyen : 15 sec**
-**Nombre de clic : 4**
+**Moyenne : 5/5** <br>
+**Temps de réalisation moyen : 15 sec** <br>
+**Nombre de clic : 4** <br>
 
-Pas de problème remonté.
+Pas de problème remonté. <br>
 Pas de suggestion.
 
 
@@ -173,7 +173,7 @@ Pas de suggestion.
 * Je me suis senti très en confiance en utilisant ce système : 4.6/5
 * J’ai eu besoin d’apprendre beaucoup de choses avant de pouvoir utiliser ce système : 1.2/5
 
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/30649b5e-3486-4978-9989-6b44e17e6baf)
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/30649b5e-3486-4978-9989-6b44e17e6baf) <br>
 **Score total :** 95.5
 
 Ce qui fait de notre application une application avec du potentiel !
