@@ -119,7 +119,7 @@ Ces deux problèmes dépendent peut être uniquement de la configuration du tél
 
 
 **Deux problèmes ont été remontés :**
-> *  Un utilisateur n'a pas vu les filtres de post : Peut-être faudrait il mieux les mettre en avant en changeant leur couleur par défaut.
+> * Un utilisateur n'a pas vu les filtres de post : Peut-être faudrait il mieux les mettre en avant en changeant leur couleur par défaut.
 > * Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
 
 **Voici les suggestions qui ont été faites :**
@@ -176,3 +176,41 @@ Pas de suggestion.
 **Score total :** 95.5
 
 Ce qui fait de notre application une application avec du potentiel !
+
+## Correction des problèmes remontés
+
+> * Si un espace se trouve à la fin de l'adresse mail au moment de la connexion, la connexion échoue (hors les téléphones mettent souvent un espace tout seul après .com)
+
+✔️ Nous avons corrigé le problème en utilisant la fonction trim(), qui supprime les espaces en début et en fin d'adresse e-mail : </br>
+`val trim_email = email.trim()`
+
+> * Un utilisateur a eu un problème au niveau de son adresse e-mail qui commence par prenom.nom@... Après avoir mis le premier point, le téléphone met automatiquement un espace.
+
+❌ Ce problème provenant de la configuration du téléphone, c'est à l'utilisateur de désactiver le correcteur automatique.
+
+> * Le tag de catégorie assigné au post disparait à la modification
+
+> * Un utilisateur n'a pas vu les filtres de post
+
+> * Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
+
+❌ Le bug n'ayant pas pu être reproduit, nous n'avons pas pu résoudre ce problème. Peut-être étais-ce une simple désynchronisation avec le serveur de Firebase ?
+
+> * Les champs s'effacent quand l'image a été sélectionnée
+> * Ajouter un tri par date
+
+
+
+## Liste des suggestions mises en place : 
+> * Rendre le bouton de déconnexion plus visible : En cours de déplacement dans la page de profil
+> * Aller au prochain champs quand on appuie sur entrée 
+> * Bloquer commentaires vides
+> * Ajouter un bouton "j'aime"
+> * Modifier l'ordre de tri des commentaires
+> * Mettre un aperçu de l'image ✔️
+> * Mettre deux chiffres pour les horaires (16:00 au lieu de 16:0)
+> * Mettre le texte sur le bouton de sélection d'image en Français ✔️
+> * Si possibilité de ne pas mettre d'image alors mettre une image par défaut en fonction du tag
+> * Afficher un message d'erreur pour savoir ce qui empêche l'enregistrement
+> * Problème avec l'heure de fin qui n'est pas logique**
+> * Mettre un indicateur de couleur pour savoir sur quel onglet on se situe sur la barre de navigation.
