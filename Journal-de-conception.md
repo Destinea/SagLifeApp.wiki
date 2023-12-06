@@ -190,21 +190,21 @@ Ce qui fait de notre application une application avec du potentiel !
 
 > * Le tag de catégorie assigné au post disparait à la modification
 
-✔️ Le code a été modifié pour afficher le tag récupéré depuis Firebase. L'implémentation était en cours mais pas encore terminée.
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/e0602be3-83a8-4ead-994f-f6956971bee8)
+✔️ Le code a été modifié pour afficher le tag récupéré depuis Firebase. L'implémentation était en cours mais pas encore terminée. </br>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/e0602be3-83a8-4ead-994f-f6956971bee8" width="2500">
+
 
 > * Un utilisateur n'a pas vu les filtres de post
 
 ✔️ Modification des couleurs pour faire ressortir les filtres.
 
-Avant : 
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/15383327-b52a-463e-b1f7-af9abf230b9a)
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/0dca6644-2e76-43d4-9676-d9dfa3fdbfd0)
+Avant : </br>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/15383327-b52a-463e-b1f7-af9abf230b9a" width="250">
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/0dca6644-2e76-43d4-9676-d9dfa3fdbfd0" width="250">
 
-Après : 
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/71c6428b-ab36-468c-b391-2245f57df12f)
-![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/76c241e1-caed-4abf-8898-2acbe046413b)
-
+Après : </br>
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/71c6428b-ab36-468c-b391-2245f57df12f" width="250">
+<img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/76c241e1-caed-4abf-8898-2acbe046413b" width="250">
 
 > * Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
 
