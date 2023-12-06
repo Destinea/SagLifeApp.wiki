@@ -190,7 +190,7 @@ Ce qui fait de notre application une application avec du potentiel !
 
 > * Le tag de catégorie assigné au post disparait à la modification
 
-✔️ Le code a été modifié pour afficher le tag récupéré depuis Firebase. L'implémentation était en cours mais pas encore terminée. </br>
+✔️ Le code a été modifié pour afficher le tag récupéré depuis Firebase. L'implémentation était en cours mais pas encore terminée. <br>
 <img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/e0602be3-83a8-4ead-994f-f6956971bee8" width="250">
 
 
