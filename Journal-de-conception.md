@@ -190,13 +190,29 @@ Ce qui fait de notre application une application avec du potentiel !
 
 > * Le tag de catégorie assigné au post disparait à la modification
 
+✔️ Le code a été modifié pour afficher le tag récupéré depuis Firebase. L'implémentation était en cours mais pas encore terminée.
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/e0602be3-83a8-4ead-994f-f6956971bee8)
+
 > * Un utilisateur n'a pas vu les filtres de post
+
+✔️ Modification des couleurs pour faire ressortir les filtres.
+
+Avant : 
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/15383327-b52a-463e-b1f7-af9abf230b9a)
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/0dca6644-2e76-43d4-9676-d9dfa3fdbfd0)
+
+Après : 
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/71c6428b-ab36-468c-b391-2245f57df12f)
+![image](https://github.com/ValentineGilles/SagLifeApp/assets/71833334/76c241e1-caed-4abf-8898-2acbe046413b)
+
 
 > * Bug : Un commentaire a été publié en triple sans nom de l'auteur. Nous n'avons pas réussi à le reproduire : A surveiller donc.
 
 ❌ Le bug n'ayant pas pu être reproduit, nous n'avons pas pu résoudre ce problème. Peut-être étais-ce une simple désynchronisation avec le serveur de Firebase ?
 
 > * Les champs s'effacent quand l'image a été sélectionnée
+
+
 > * Ajouter un tri par date
 
 
