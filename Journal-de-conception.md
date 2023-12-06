@@ -196,13 +196,13 @@ Ce qui fait de notre application une application avec du potentiel !
 
 > * Un utilisateur n'a pas vu les filtres de post
 
-✔️ Modification des couleurs pour faire ressortir les filtres.
+✔️ Modification des couleurs pour faire ressortir les filtres. Difficile de faire mieux car les filtres sont quand même plutôt visibles de base.
 
-Avant : </br>
+**Avant :** <br>
 <img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/15383327-b52a-463e-b1f7-af9abf230b9a" width="250">
 <img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/0dca6644-2e76-43d4-9676-d9dfa3fdbfd0" width="250">
 
-Après : </br>
+**Après :** <br>
 <img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/76c241e1-caed-4abf-8898-2acbe046413b" width="250">
 <img src="https://github.com/ValentineGilles/SagLifeApp/assets/71833334/71c6428b-ab36-468c-b391-2245f57df12f" width="250">
 
@@ -212,12 +212,11 @@ Après : </br>
 
 > * Les champs s'effacent quand l'image a été sélectionnée
 
-
-> * Ajouter un tri par date pour les événements
-
+✔️ Le problème a été résolu tout seul lorsque nous avons fait des modifications pour télécharger et afficher l'image après séléction.
 
 
 ## Liste des suggestions mises en place : 
+> * Ajouter un tri par date pour les événements
 > * Rendre le bouton de déconnexion plus visible : En cours de déplacement dans la page de profil
 > * Aller au prochain champs quand on appuie sur entrée 
 > * Bloquer commentaires vides
