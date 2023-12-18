@@ -74,6 +74,9 @@ Pour la navigation, nous avons utilisé le composant NavHost avec des fragments.
 
 Pour la base de données, nous avons utilisé firebase.
 
+Les utilisateurs reçoivent une notification à l'ajout d'un post, d'un événement, d'un établissement.
+
+
 ## Test d’utilisabilité
 
 Le 20 Novembre 2023, nous avons fait tester le prototype de notre application à 5 personnes. Bien que nous n'ayons pas fini le développement de plusieurs fonctionnalités et connaissance de plusieurs bug, il était interessant d'avoir le retour de personnes extérieures au projet et cible de notre application.
